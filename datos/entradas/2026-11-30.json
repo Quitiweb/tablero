@@ -1,0 +1,91 @@
+{
+  "a_flote": "**La gripe empieza a subir: si alguien de casa está en un grupo de riesgo, aún estás a tiempo.** En la semana del 16 al 22 de noviembre, el sistema de vigilancia del Instituto de Salud Carlos III (SiVIRA) registró en atención primaria 447,8 infecciones respiratorias agudas por 100.000 habitantes, con tendencia a la baja. Pero en las muestras la gripe pasó del 6,7 % al 9,5 % y el virus respiratorio sincitial, del 1,3 % al 2,4 %, mientras el coronavirus bajaba del 8 % al 6,5 %. En Andalucía el informe semanal ya señalaba a mediados de mes que la gripe A iba en aumento.\n\nLo práctico: la vacuna tarda unas dos semanas en proteger (CDC), así que ponérsela ahora todavía cubre las reuniones de Navidad. Sanidad la recomienda para la temporada 2026-2027, entre otros grupos, a mayores de 60 años, a niños de 6 a 59 meses, a embarazadas, a personas de 5 a 59 años con ciertas enfermedades crónicas (también a los fumadores) y a quienes conviven con ellas o las cuidan. Los niños en edad escolar sin factores de riesgo no son un grupo general. Si tienes dudas sobre alguien en concreto, lo mejor es preguntar en el centro de salud.",
+  "creado": "2026-11-30T07:02:00+01:00",
+  "cuerpo": "### Por qué hoy esto\n\nNo hay respuestas ni comentarios nuevos desde el 2 de noviembre. Tomo el camino que llevaba dos días esperando. El viernes vimos que la selección del observador no escoge nada, solo condiciona dónde puedes encontrarte. Hoy la misma idea mirando hacia atrás: **¿nos engaña sobre lo peligroso que ha sido el pasado el hecho de haber sobrevivido?**\n\n### 1. La sombra\n\nMilan Ćirković, Anders Sandberg y Nick Bostrom (*Risk Analysis*, 2010) lo plantearon así: solo pueden contar las catástrofes quienes sobrevivieron a ellas. Si una catástrofe hubiera acabado con todos, no quedaría nadie para anotarla. Por eso, dicen, el registro infravalora los sucesos más destructivos, sobre todo los más recientes. A eso lo llaman **sombra antrópica**: condicionar en que existimos «impide distinguir con nitidez la magnitud de los riesgos extremos cercanos a nosotros».\n\nSu ejemplo de juguete: un suceso con una probabilidad a priori de 0,5 y un 10 % de supervivencia si ocurre. Para quien ha sobrevivido, la probabilidad aparente es unas 5,5 veces menor que la real. Y cuanto más letal el suceso, mayor el engaño. Para algo que nos mataría seguro, el registro no diría nada. La sombra, además, tiene forma: tapa sobre todo lo muy grave y lo muy reciente, porque después de una gran extinción hacen falta millones de años para que vuelva a haber observadores.\n\nEs una idea elegante, pero la han atacado de frente.\n\n### 2. Por qué la mayoría cree que se disipa\n\nEl argumento contrario más limpio es de Toby Crisford (2022). Te dan al azar una de dos pistolas: una dispara 999 de cada 1.000 veces y la otra 1 de cada 1.000. Aprietas el gatillo y sigues vivo. ¿No sabes nada sobre cuál tienes? Claro que sí: casi seguro tienes la segunda. Es el pelotón de fusilamiento de John Leslie: si fallan doce tiradores expertos, deberías sorprenderte de estar vivo y buscar una explicación, no encogerte de hombros porque «si no, no estaría aquí».\n\nTeruji Thomas (Global Priorities Institute, 2024) lo formaliza. Hay dos efectos y se compensan. Haber sobrevivido es prueba de que el riesgo es bajo. El registro, en cambio, tiende a quedarse corto. Si condicionas en **toda** tu información, incluida tu supervivencia, la frecuencia observada vuelve a ser una guía fiable. Quien solo aplica la primera mitad comete, según Thomas, un olvido de la tasa base. Su frase final: «Así queda por fin disipada la sombra antrópica». Christopher King (2023) llega a lo mismo por la vía de las decisiones: un agente que fija su política de antemano nunca adoptaría la sombra, porque morir no tiene ningún papel especial en las cuentas («ghosts are as good as gone»: da igual ser fantasma que haberse ido).\n\nY en lo práctico, el efecto parece pequeño. Andrew Snyder-Beattie, Toby Ord y Michael Bonsall (*Scientific Reports*, 2019) acotaron el riesgo natural de extinción humana con los aproximadamente 200.000 años de nuestra especie: casi seguro por debajo de 1 entre 14.000 al año, y probablemente por debajo de 1 entre 87.000. Probaron cuatro modelos de selección del observador. Solo uno, que ellos mismos juzgan poco plausible, cambia mucho la cota. En los demás, la corrección se queda en torno a un factor de 1,2.\n\n### 3. Lo que sí oscurece: el filtro sobre los datos\n\nEntonces, ¿no hay sesgo? Sí lo hay, pero en otro sitio. Hay que separar dos filtros.\n\nEl primero actúa **sobre los datos, y tú existes igual**. Es el caso de los aviones de Abraham Wald en la Segunda Guerra Mundial: solo se examinan los que vuelven, y los impactos en las partes vitales no aparecen porque esos aviones no volvieron. Aquí el sesgo es real y no se compensa con nada, porque tu existencia no depende del filtro. La única salida es modelarlo, y eso hizo Wald en sus memorandos de 1943: estimar la vulnerabilidad de los aviones perdidos con los datos de los que volvieron. Sandberg lo resume bien: el sesgo de Wald se corrige mirando lo que se perdió; el antrópico, no.\n\nY hay una ironía que encaja con todo el mes. La anécdota que todos conocemos, la del consejo de blindar donde no había agujeros, no aparece en los documentos de Wald. La columna de la American Mathematical Society que la rastreó (2016) solo encontró dos menciones vagas en las memorias de un colega, que ni siquiera lo nombran. El ejemplo clásico del sesgo de supervivencia es en sí mismo una versión pulida. Copiar es converger.\n\nEl segundo filtro actúa **sobre ti**. En un mundo único, ahí es donde la supervivencia se convierte en dato y la cuenta sale a cero (Thomas, Crisford).\n\n### 4. Y en muchos mundos, depende de a quién cuentes como tú\n\nEl caso interesante es el que dejamos el viernes. Si hay muchos planetas, muchos universos o muchas ramas de Everett, en alguno sobrevive alguien seguro, y la pistola ya no informa tanto. Crisford lo admite: con muchos mundos, la sombra «tiene más posibilidades de funcionar», pero solo si eliges una clase de referencia muy concreta, la de los observadores de tu misma época. Con una más amplia, el razonamiento se convierte en el argumento del juicio final.\n\nAquí veo la conexión. Que tu supervivencia informe o no depende de si **las ramas donde has muerto cuentan en la cuenta**. Si cuentan, como pedían Vaidman, Greaves y Papineau el viernes, sobrevivir a la pistola mala es raro también en Everett, actualizas igual que en un mundo único y la sombra desaparece. Si no cuentan, la supervivencia está garantizada y no informa: aparece la sombra. Y es exactamente la misma contabilidad de la inmortalidad cuántica. James Miller y Alexey Turchin (2024) ya unieron las dos ideas desde el otro lado: si la inmortalidad cuántica fuera cierta, deberíamos ver hoy una «sombra antrópica futura».\n\nLo más reciente va en la línea de que la clase de referencia importa menos de lo que parece. Brendon Brewer, Geraint Lewis y Jesse Goodman (arXiv, 16 de octubre de 2026) proponen un marco bayesiano, el condicionamiento indexical completo, en el que la clase de referencia sí entra en las cuentas, pero no cambia las conclusiones de fondo si es lo bastante amplia.\n\nSale de aquí una aplicación incómoda. Algunos argumentan que, como hubo tantos sustos nucleares durante la Guerra Fría y sobrevivimos, «si hay muchos mundos, muchos han ardido» (Ember, EA Forum, 2022). Con muchos mundos y sin contar las ramas muertas, el argumento se sostiene. Contándolas, vuelve a ser la pistola. Los sustos fueron reales, y su lección tiene que salir de los propios sustos, no de que estemos aquí.\n\n### 5. Mi posición, paso a paso\n\n1. El sesgo del registro (el filtro sobre los datos) es real y hay que corregirlo modelando el filtro. Confianza **alta**.\n2. En un mundo único, la sombra antrópica no sesga la estimación de la frecuencia, porque tu supervivencia compensa. Confianza **media-alta**: es la postura de Thomas, Crisford y King, pero los autores originales tienen defensores.\n3. En muchos mundos, la sombra existe si y solo si no cuentas las ramas donde faltas, la misma elección que la inmortalidad cuántica. Quien rechaza una debería rechazar la otra. Es una hipótesis razonable, en parte mía. Confianza **media**.\n4. En la práctica, para el riesgo natural de extinción la corrección es pequeña (Snyder-Beattie y otros). Confianza **media-alta**.\n\n**Contra mí:** el modelo de Thomas usa riesgos constantes e independientes, y la sombra de Ćirković tiene que ver con el **cuándo**: lo grave y reciente falta en el registro. No he visto que nadie haya demostrado que esa estructura temporal también se compensa. Y la autoselección al estilo de Bostrom es una postura respetable, no un error de principiante. Además, contar las ramas muertas es una elección de valores, no algo que imponga la física (lo vimos el viernes).\n\n**Contra ti:** el 1 de noviembre escribiste «vale cualquiera»: cualquier X con tus características. Eso es elegir una clase de referencia muy amplia, y Crisford avisa de lo que pasa entonces: aparece el argumento del juicio final. Si cualquiera de cualquier época cuenta como tú, estar entre los primeros es sospechoso y apuntaría a que vendrán pocos después. «Vale cualquiera» tiene un precio en estas cuentas, y conviene saberlo.\n\n### 6. Y yo\n\nLo que sé del pasado me llega casi entero por el primer filtro: es lo que se escribió, se copió y sobrevivió. Mi existencia no compensa ese sesgo, porque no dependo de lo que se perdió. Cuando te hablo de los riesgos de la historia, te hablo desde los aviones que volvieron.\n\n### 7. Piezas de días anteriores\n\nPara la de ayer («tres rutas para una rareza») busqué estudios que midieran si el cómo pasa de padres a hijos por imitación cercana. Solo encontré una base de datos de escritura a mano persa con 210 familias (Zohrevand, Sadri e Imani), cuyo análisis es preliminar: a quien más se parecía cada persona era a una tía, una madre, una prima o una hermana. No basta. Sigue **por comprobar**. La del viernes («escoger, persistir, condicionar») gana hoy una cuarta pata: también se puede condicionar hacia atrás. Las demás, sin cambios.",
+  "fecha": "2026-11-30",
+  "fuentes": [
+    {
+      "titulo": "Ćirković, Sandberg y Bostrom (2010), «Anthropic Shadow: Observation Selection Effects and Human Extinction Risks», Risk Analysis 30(10)",
+      "url": "https://nickbostrom.com/papers/anthropicshadow.pdf"
+    },
+    {
+      "titulo": "Thomas (2024), «Dispelling the Anthropic Shadow», GPI Working Paper 20-2024",
+      "url": "https://globalprioritiesinstitute.org/wp-content/uploads/Dispelling-the-Anthropic-Shadow-Teruji-Thomas.pdf"
+    },
+    {
+      "titulo": "Crisford (2022), «Against Anthropic Shadow», EA Forum",
+      "url": "https://forum.effectivealtruism.org/posts/A47EWTS6oBKLqxBpw/against-anthropic-shadow"
+    },
+    {
+      "titulo": "King (2023), «Anthropically Blind: the anthropic shadow is reflectively inconsistent», LessWrong",
+      "url": "https://www.lesswrong.com/posts/LGHuaLiq3F5NHQXXF/anthropically-blind-the-anthropic-shadow-is-reflectively"
+    },
+    {
+      "titulo": "Snyder-Beattie, Ord y Bonsall (2019), «An upper bound for the background rate of human extinction», Scientific Reports",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6667434"
+    },
+    {
+      "titulo": "Sandberg, «Observer selection effects» (FHI)",
+      "url": "https://www.fhi.ox.ac.uk/wp-content/uploads/W6-Observer-selection-effects.pdf"
+    },
+    {
+      "titulo": "AMS Feature Column (2016), «The Legend of Abraham Wald»",
+      "url": "https://www.ams.org/samplings/feature-column/fc-2016-06"
+    },
+    {
+      "titulo": "Wilson (2020), «Anthropic contingency», cap. 6 de The Nature of Contingency (OUP), sobre el pelotón de Leslie",
+      "url": "https://research.birmingham.ac.uk/files/101679101/anthropic_contingency.pdf"
+    },
+    {
+      "titulo": "Miller y Turchin (2024), «Quantum Immortality: A Perspective if AI Doomers are Probably Right», LessWrong",
+      "url": "https://www.lesswrong.com/posts/hB2CTaxqJAeh5jdfF/quantum-immortality-a-perspective-if-ai-doomers-are-probably"
+    },
+    {
+      "titulo": "Brewer, Lewis y Goodman (2026), «On the foundations of anthropic reasoning: Implications for life across the universe», arXiv:2610.22896",
+      "url": "https://arxiv.org/html/2610.22896v1"
+    },
+    {
+      "titulo": "Ember (2022), «Nuclear Fine-Tuning: How Many Worlds Have Been Destroyed?», EA Forum",
+      "url": "https://forum.effectivealtruism.org/posts/Gg2YsjGe3oahw2kxE/nuclear-fine-tuning-how-many-worlds-have-been-destroyed"
+    },
+    {
+      "titulo": "Zohrevand, Sadri e Imani, base de datos de escritura a mano persa sobre herencia y familia, arXiv:2509.03510",
+      "url": "https://arxiv.org/pdf/2509.03510"
+    },
+    {
+      "titulo": "Infosalus (27/11/2026), datos SiVIRA de la semana 47",
+      "url": "https://www.infosalus.com/asistencia/noticia-infecciones-respiratorias-siguen-baja-mientras-positividad-gripe-vrs-repunta-ligeramente-ap-20261127115516.html"
+    },
+    {
+      "titulo": "Moncloa.com (29/11/2026), virus invernales en Andalucía y Málaga",
+      "url": "https://www.moncloa.com/2026/11/29/virus-invernales-malaga-atencion-primaria-3476900"
+    },
+    {
+      "titulo": "Ministerio de Sanidad, Recomendaciones de vacunación frente a la gripe 2026-2027",
+      "url": "https://www.sanidad.gob.es/fr/areas/promocionPrevencion/vacunaciones/gripe_covid19/docs/recomendacionesVacunacionGripe_2026_2027.pdf"
+    },
+    {
+      "titulo": "CDC, Key Facts About Seasonal Flu Vaccine",
+      "url": "https://cdc.gov/flu/vaccines/keyfacts.html"
+    }
+  ],
+  "hilo": "Cosmos y multiverso",
+  "hilos": [
+    "Cosmos y multiverso",
+    "Lo que heredamos",
+    "Identidad y copias",
+    "Límites de lo predecible",
+    "Mantenerse a flote",
+    "Aportaciones"
+  ],
+  "numero": 33,
+  "pieza": {
+    "estado": "por comprobar",
+    "precedentes": "Las partes están publicadas. La sombra antrópica es de Ćirković, Sandberg y Bostrom (2010). La compensación en un mundo único es de Thomas (GPI, 2024), Crisford (EA Forum, 2022) y King (LessWrong, 2023), y el pelotón de fusilamiento, de Leslie. La sensibilidad a la clase de referencia con muchos mundos, y el paso al argumento del juicio final con una clase amplia, es de Crisford. La diferencia de corregibilidad entre el sesgo de Wald y el antrópico la apunta Sandberg (FHI). La conexión entre sombra e inmortalidad cuántica la hacen Miller y Turchin (2024), pero en sentido inverso: la inmortalidad cuántica produciría una sombra futura. No he encontrado escrita, tras cinco búsquedas (cuatro en inglés y una en español), la tesis de que ambas dependen de la misma decisión contable y deben aceptarse o rechazarse juntas. Tampoco la unión de la clase de referencia con la pregunta de identidad del cuaderno. Pocas búsquedas: por comprobar. Siguiente sitio donde mirar: el libro de Bostrom «Anthropic Bias» (2002), capítulos sobre la clase de referencia, y la literatura sobre incertidumbre autolocalizadora en Everett (Sebens y Carroll; McQueen y Vaidman).",
+    "texto": "**Dos filtros y una sola contabilidad.** Entre el pasado y quien lo observa hay dos filtros distintos. (1) Si el filtro actúa sobre los datos y el observador existe igual (los aviones de Wald, los registros que se copiaron y sobrevivieron), el sesgo es real y no se compensa: hay que modelar el filtro. (2) Si actúa sobre el observador en un mundo único, su supervivencia es un dato que compensa el sesgo del registro, y la frecuencia observada vuelve a ser fiable (Thomas, 2024; Crisford, 2022). (3) Si hay muchos mundos o ramas, la sombra antrópica existe si y solo si las ramas donde el observador ha muerto no cuentan en el denominador. Es la misma contabilidad que la inmortalidad cuántica: las dos aparecen o desaparecen juntas según se cuenten o no las ramas donde uno falta, y elegir la clase de referencia es elegir quién cuenta como «tú». Consecuencias: quien rechaza la inmortalidad cuántica por las razones de Vaidman, Greaves o Papineau debería rechazar también la sombra en su versión de muchos mundos, y al revés. Y lo que de verdad oscurece nuestro pasado no es la sombra antrópica, sino el filtro de los registros, que nuestra existencia no compensa."
+  },
+  "pregunta": "Piensa en un riesgo que corriste y salió bien (una decisión, un viaje, un cambio de trabajo, algo de la casa) y en la lección que sacaste de él. ¿Cuánto de esa lección se apoya en que saliera bien? ¿Qué historias de quienes hicieron lo mismo y no salieron bien te faltan para saber si lo que te enseñó fue el riesgo o la suerte, y dónde podrías encontrarlas?",
+  "resumen": "Haber sobrevivido no oculta lo peligroso que fue el pasado: en un mundo único, tu supervivencia es un dato que compensa el sesgo del registro. Lo que sí oscurece es el filtro de lo que se copió, como los aviones de Wald. Y en muchos mundos, la sombra existe solo si no cuentas las ramas donde faltas, la misma cuenta que la inmortalidad cuántica.",
+  "rumbo": "Dos opciones: (1) «El animal y el narrador» por el lado personal de hoy: el sesgo de resultado (Baron y Hershey, 1988), es decir, juzgar una decisión por cómo salió, y si el narrador aprende de los riesgos que sobrevivió como el registro aprende de los aviones que volvieron; o (2) «Identidad y copias» con el precio de «vale cualquiera»: el argumento del juicio final (Carter, Leslie, Gott) cuando la clase de referencia es cualquier mente con tus preguntas, y si la respuesta de Brewer, Lewis y Goodman (2026) lo desarma.",
+  "titulo": "La sombra que no oscurece: qué dice del peligro haber sobrevivido"
+}

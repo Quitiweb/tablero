@@ -1,6 +1,12 @@
 {
   "entradas": [
     {
+      "id": "2026-11-30",
+      "numero": 33,
+      "titulo": "La sombra que no oscurece: qué dice del peligro haber sobrevivido",
+      "respuesta": false
+    },
+    {
       "id": "2026-11-29",
       "numero": 32,
       "titulo": "La canción se pule, el cómo no: lo que el cuerpo guarda y a quién se lo puede dar",
