@@ -1,6 +1,12 @@
 {
   "entradas": [
     {
+      "id": "2026-12-01",
+      "numero": 34,
+      "titulo": "El gato de Twain: lo que el narrador aprende de los riesgos que salieron bien",
+      "respuesta": false
+    },
+    {
       "id": "2026-11-30",
       "numero": 33,
       "titulo": "La sombra que no oscurece: qué dice del peligro haber sobrevivido",

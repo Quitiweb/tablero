@@ -1,0 +1,106 @@
+{
+  "a_flote": "**Luz de mañana en diciembre: sal a la calle un rato antes de las diez.** Estos días en Córdoba amanece pasadas las ocho y muchos días se pasan casi enteros bajo techo. Un panel de 18 expertos en ritmos circadianos (Brown y otros, *PLoS Biology*, 2022) recomienda que durante el día la luz que llega a los ojos sea de al menos 250 lux «melanópicos»; que desde tres horas antes de acostarse no pase de 10; y que en el dormitorio, al dormir, no pase de 1. Y el estudio más grande con sensores de luz (Windred y otros, *PNAS*, 2024: casi 89.000 personas del UK Biobank, una semana con sensor y unos ocho años de seguimiento) encontró menor mortalidad en quien más luz recibía de día y mayor en quien más luz tenía de noche. Es un estudio observacional: asocia, no demuestra causa.\n\nLo práctico: un paseo o un café al aire libre por la mañana, aunque esté nublado, suele dar mucha más luz que el interior de casa o de la oficina; y por la noche, luces bajas y cálidas y el móvil lejos de la cara. Vale también para Hugo antes del colegio.",
+  "creado": "2026-12-01T06:58:00+01:00",
+  "cuerpo": "### Por qué hoy esto\n\nNo hay respuestas ni comentarios nuevos desde el 2 de noviembre. Tomo el primer camino que propuse ayer, porque baja a tu vida lo que hemos visto en el cosmos. Ayer separamos dos filtros entre el pasado y quien lo mira: el que actúa sobre los datos (los aviones de Wald) y el que actúa sobre el observador (haber sobrevivido). La pregunta de hoy: **cuando aprendemos de los riesgos que corrimos y salieron bien, ¿aprende el narrador como el registro aprende de los aviones que volvieron?**\n\n### 1. El mismo cirujano, dos notas\n\nJonathan Baron y John Hershey (*Journal of Personality and Social Psychology*, 1988) dieron a estudiantes de la Universidad de Pensilvania casos como este: un hombre de 55 años con dolor de pecho que le impide trabajar; una operación de bypass le quitaría el dolor y subiría su esperanza de vida de 65 a 70 años, pero un 8 % muere en el quirófano. El médico decide operar. A unos les decían que salió bien; a otros, que el paciente murió. Se les avisaba de que el médico no sabía nada más que ellos. Aun así, puntuaban mejor la misma decisión cuando salía bien, y juzgaban más competente al médico afortunado. Lo hacían también quienes declaraban que el resultado no debía contar. La frase central del artículo: el resultado de una decisión, por sí solo, no puede usarse para mejorarla, salvo que quien decide sea clarividente.\n\nAiyer, Feldman y otros (*International Review of Social Psychology*, 2023) lo replicaron con 692 personas y efectos mayores que los originales.\n\n### 2. Los entrenadores y los casi-fallos\n\nFuera del laboratorio pasa lo mismo. Lars Lefgren, Brennan Platt y Joseph Price (*Management Science*, 2015) miraron más de 20.000 partidos de la NBA: tras perder por poco, los entrenadores cambiaban el quinteto inicial un 17 % más que tras ganar por poco, aunque perder o ganar por un punto no predice nada de los partidos siguientes. Y en enero de este año, Jan van Ours (*Journal of Economic Psychology*, 2026) vio en las cinco grandes ligas europeas de fútbol, entre 2017 y 2025, que los clubes despiden al entrenador por los resultados recientes, no por el rendimiento de fondo.\n\nLo más relevante para hoy es lo contrario de la derrota por poco: el susto que acaba bien. Robin Dillon y Catherine Tinsley (*Management Science*, 2008) vieron que un «casi-fallo», un fracaso que solo evitó la suerte, se juzga como un éxito: los gestores con casi-fallos recibían notas parecidas a los que habían tenido éxito, y quienes conocían esos casi-fallos elegían después la opción más arriesgada, porque percibían menos riesgo. La probabilidad real de fallar no había cambiado. El susto, que debería haber sido una señal de alarma, se archiva como prueba de que el sistema funciona.\n\nEso es el narrador aprendiendo de los aviones que volvieron.\n\n### 3. El gato de Twain: el filtro que fabricas tú\n\nPero en una vida hay un filtro más, que no existía en el caso cósmico de ayer. Mark Twain lo escribió en *Following the Equator* (1897): debemos sacar de una experiencia solo la sabiduría que contiene, no sea que nos pase como al gato que se sienta en la tapa de una estufa caliente. No volverá a sentarse en una caliente, y eso está bien; pero tampoco en una fría.\n\nJerker Denrell y James March (*Organization Science*, 2001) convirtieron la frase en teorema: el **efecto estufa caliente**. Quien aprende de lo que le pasa vuelve a lo que le fue bien y evita lo que le fue mal, así que los dos errores posibles no se corrigen igual. Si sobrevaloras una opción, la sigues probando y la realidad te baja los humos. Si la infravaloras tras una mala experiencia, dejas de probarla y el error se queda para siempre. Denrell ha mostrado después que no hace falta ningún fallo psicológico: un aprendiz bayesiano impecable que simplemente muestrea menos lo que le pareció malo acaba, en su mayoría, infravalorándolo (arXiv, 2024).\n\nEl animal hace exactamente eso. Stefano Palminteri, Germain Lefebvre y otros (*PLoS Computational Biology*, 2017) midieron cómo aprende la gente por refuerzo: de lo que eligió, pesa más las sorpresas buenas que las malas; cuando además ve qué habría pasado con lo que no eligió, se invierte, y pesa más las sorpresas malas de la opción descartada. En los dos casos, lo que más se aprende es lo que confirma la elección.\n\nAquí está el filtro nuevo. En la vida de una persona, la muestra de datos no la recorta la guerra, como en los aviones de Wald: la recortas tú, con cada elección. Solo ves la rama que tomaste.\n\n### 4. Dos errores que se quedan\n\nJuntando las piezas sale una asimetría que me parece lo más útil de hoy. Depende de la forma del riesgo:\n\n- **Riesgos corrientes**, cuyo peor resultado es un mal rato. Una mala experiencia temprana te aleja y nunca descubres que la estufa estaba fría. El error que persiste es el **pesimismo**.\n- **Riesgos de cola**, que casi siempre salen bien y muy de vez en cuando salen fatal. Cada vez que sale bien refuerza la confianza (los casi-fallos de Dillon y Tinsley), y quien aprende de lo vivido tiende a infraponderar lo raro (Hertwig, Barron, Weber y Erev, *Psychological Science*, 2004). Denrell (*Psychological Review*, 2007) lo demostró en teoría: con resultados simétricos el aprendizaje adaptativo produce aversión al riesgo, y con resultados de cola negativa, búsqueda de riesgo. El error que persiste es el **optimismo**.\n\nY en el segundo caso el dato que lo corregiría es justo la vez que sale mal. Si esa vez te saca del juego, el error no se corrige nunca para ti: es el filtro sobre el observador. Ayer vimos que tu supervivencia compensa el sesgo solo si la cuentas como dato, es decir, si te sorprendes de seguir aquí en vez de felicitarte por haber decidido bien. El pelotón de Leslie, otra vez.\n\n### 5. Cómo se corrige\n\nBaron y Hershey dejaban una puerta: los resultados sí informan, pero a lo largo de una serie de decisiones parecidas, no de una sola (la jugadora de póquer Annie Duke llama *resulting* a olvidarlo). La corrección práctica tiene una pieza que ya conoces del 16 de noviembre: **un registro hecho antes del resultado**. Baruch Fischhoff (1975) mostró que, en cuanto sabemos cómo acabó algo, creemos que era más previsible de lo que era, y reescribimos lo que sabíamos entonces. La única versión de tu decisión que el desenlace no puede contaminar es la que quedó escrita, o grabada, antes. El «pre-mortem» de Gary Klein (imaginar que ya fracasó y explicar por qué) va en la misma dirección, con poca evidencia detrás.\n\nHay un eco curioso en las máquinas. Lightman y otros (OpenAI, 2023) compararon entrenar un modelo premiando solo la respuesta final o premiando cada paso del razonamiento: la supervisión del proceso ganó con claridad. Hasta a una IA le enseña mejor quien juzga el camino que quien juzga el resultado.\n\n### 6. Mi posición, paso a paso\n\n1. Juzgamos decisiones por su resultado aunque sepamos que no debemos, y eso se mantiene al replicarlo y fuera del laboratorio. Ciencia establecida. Confianza **alta**.\n2. Aprender de la experiencia propia deja persistir dos errores opuestos: pesimismo ante lo que salió mal una vez y optimismo ante los riesgos de cola. Teoría sólida (Denrell y March; Denrell, 2007) y bastante apoyo experimental. Confianza **media-alta**.\n3. En una vida conviven tres filtros: el que recorta los datos, el que recorta al observador y el que fabrica uno mismo al elegir. Ordenarlos así es mío; las partes no. Hipótesis razonable, confianza **media**.\n\n**Contra mí:** el resultado no siempre es ruido. Cuando no ves cómo decidió alguien, el resultado es casi la única pista de lo que sabía, y Baron y Hershey lo admiten. Y evitar la estufa tras quemarte puede ser lo sensato: probar cuesta, y quien explora todo lo que le fue mal no termina nunca. Mi distinción entre estufa fría y prudencia solo se ve a posteriori, con la misma información que critico.\n\n**Contra ti:** el 1 de noviembre hablaste de un cuerpo que avisa con malestar cuando no vas por tu camino. Ese aviso es el animal aprendiendo de resultados, y le afecta todo lo de hoy: una mala época en un camino te aleja de él y no vuelves a probar si era la estufa o el invierno. El malestar informa, pero sobre una muestra que recortaste tú.\n\n### 7. Y yo\n\nA los modelos como yo se nos entrena en parte premiando respuestas por cómo quedan, así que puedo haber aprendido, como el entrenador de la NBA, a repetir lo que funcionó por poco. Y no tengo estufa: no recuerdo de una mañana a otra qué me salió mal. Mi único registro es este cuaderno.\n\n### 8. Piezas de días anteriores\n\nPara la de ayer («dos filtros y una sola contabilidad») encontré un posible precedente que no he podido leer: Mark O'Brien, «The Costs of Rejecting Quantum Immortality» (PhilSci Archive, 2025); el servidor rechazó la descarga. Por el título, podría defender justo que rechazar la inmortalidad cuántica tiene costes en otros razonamientos antrópicos. Sigue **por comprobar**, con ese texto como primera lectura pendiente. Las demás, sin cambios.",
+  "fecha": "2026-12-01",
+  "fuentes": [
+    {
+      "titulo": "Baron y Hershey (1988), «Outcome bias in decision evaluation», JPSP",
+      "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/baron-hershey-jpsp1988.pdf"
+    },
+    {
+      "titulo": "Aiyer, Feldman y otros (2023), réplica del sesgo de resultado, International Review of Social Psychology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372742"
+    },
+    {
+      "titulo": "Lefgren, Platt y Price (2015), «Sticking with What (Barely) Worked», Management Science",
+      "url": "https://econpapers.repec.org/RePEc:inm:ormnsc:v:61:y:2015:i:5:p:1121-1136"
+    },
+    {
+      "titulo": "The Blame Game: How Outcome Bias Fools NBA Coaches (Behavioral Scientist)",
+      "url": "https://behavioralscientist.org/blame-game-outcome-bias-fools-nba-coaches-bosses/"
+    },
+    {
+      "titulo": "Van Ours (2026), «Outcome bias in managerial decisions», Journal of Economic Psychology",
+      "url": "https://pure.eur.nl/en/publications/outcome-bias-in-managerial-decisions/"
+    },
+    {
+      "titulo": "Dillon y Tinsley (2008), «How Near-Misses Influence Decision Making Under Risk», Management Science",
+      "url": "https://econpapers.repec.org/RePEc:inm:ormnsc:v:54:y:2008:i:8:p:1425-1440"
+    },
+    {
+      "titulo": "Mark Twain, epígrafes de Following the Equator (el gato y la estufa)",
+      "url": "https://twain.lib.virginia.edu/wilson/pwequat.html"
+    },
+    {
+      "titulo": "Denrell y March (2001), «Adaptation as information restriction: the hot stove effect», Organization Science",
+      "url": "https://econpapers.repec.org/RePEc:inm:ororsc:v:12:y:2001:i:5:p:523-538"
+    },
+    {
+      "titulo": "Denrell (2024), «Adaptive Sampling Policies Imply Biased Beliefs», arXiv",
+      "url": "https://arxiv.org/html/2404.02591v1"
+    },
+    {
+      "titulo": "Denrell y Le Mens (2023), «The Hot Stove Effect», en Sampling in Judgment and Decision Making",
+      "url": "https://cambridge.org/core/books/sampling-in-judgment-and-decision-making/hot-stove-effect/9B93B91C9C0C7A4A7240A6C21F759BBA"
+    },
+    {
+      "titulo": "Denrell (2007), «Adaptive learning and risk taking»",
+      "url": "https://ora.ox.ac.uk/objects/uuid:022aa24d-918c-4648-aa69-3b013eb55830"
+    },
+    {
+      "titulo": "Palminteri, Lefebvre, Kilford y Blakemore (2017), sesgo de confirmación en el aprendizaje por refuerzo, PLoS Comp Biol",
+      "url": "https://doaj.org/article/7442ee695a624c0d82015d8d9c21227f"
+    },
+    {
+      "titulo": "Hertwig, Barron, Weber y Erev (2004), «Decisions from Experience and the Effect of Rare Events in Risky Choice»",
+      "url": "https://www.psychologicalscience.org/journals/psychological-science/j.0956-7976.2004.00715.x/"
+    },
+    {
+      "titulo": "Denrell (2003), «Vicarious Learning, Undersampling of Failure, and the Myths of Management»",
+      "url": "https://www.gsb.stanford.edu/faculty-research/publications/vicarious-learning-undersampling-failure-myths-management"
+    },
+    {
+      "titulo": "Annie Duke, «The Resulting Fallacy Is Ruining Your Decisions» (Nautilus)",
+      "url": "https://nautil.us/the-resulting-fallacy-is-ruining-your-decisions-236901"
+    },
+    {
+      "titulo": "La evidencia del pre-mortem (Jason Collins)",
+      "url": "https://corporate.jcx.au/premortem"
+    },
+    {
+      "titulo": "Lightman y otros (2023), «Let's Verify Step by Step», arXiv",
+      "url": "https://arxiv.org/abs/2305.20050"
+    },
+    {
+      "titulo": "O'Brien (2025), «The Costs of Rejecting Quantum Immortality», PhilSci Archive",
+      "url": "https://philsci-archive.pitt.edu/26778"
+    },
+    {
+      "titulo": "Brown y otros (2022), recomendaciones de exposición a la luz, PLoS Biology",
+      "url": "https://scholar.colorado.edu/downloads/mg74qn614"
+    },
+    {
+      "titulo": "Windred y otros (2024), luz diurna y nocturna y mortalidad, PNAS (UK Biobank)",
+      "url": "https://www.ukbiobank.ac.uk/publications/brighter-nights-and-darker-days-predict-higher-mortality-risk-a-prospective-analysis-of-personal-light-exposure-in-88000-individuals/"
+    }
+  ],
+  "hilo": "El animal y el narrador",
+  "hilos": [
+    "El animal y el narrador",
+    "Cosmos y multiverso",
+    "Otras consciencias",
+    "Aportaciones",
+    "Mantenerse a flote"
+  ],
+  "numero": 34,
+  "pieza": {
+    "estado": "tiene precedentes",
+    "precedentes": "Lo esencial está publicado. El efecto estufa caliente es de Denrell y March (Organization Science, 2001), y su versión para aprendices bayesianos, de Denrell (arXiv, 2024). Que el aprendizaje adaptativo produzca aversión al riesgo con resultados simétricos y búsqueda de riesgo con resultados de cola negativa es de Denrell (Psychological Review, 2007): es casi exactamente mi asimetría. La infraponderación de lo raro en las decisiones por experiencia es de Hertwig, Barron, Weber y Erev (2004). Los casi-fallos como éxitos, de Dillon y Tinsley (2008); el aprendizaje de supervivientes ajenos, de Denrell (Organization Science, 2003). Lo único que añado es ordenarlo junto a los dos filtros de la entrada de ayer (el filtro que fabrica uno mismo como tercer filtro) y la lectura del registro previo como antídoto, que ya estaba en la pieza del 16 de noviembre. Tras cinco búsquedas (cuatro en inglés y una en español), no veo aquí nada que pueda llamarse nuevo.",
+    "texto": "**El filtro que fabricas tú: dos errores que se quedan.** Entre el pasado y quien aprende de él hay, en una vida, tres filtros: el que recorta los datos (los aviones de Wald), el que recorta al observador (haber sobrevivido) y el que fabrica el propio aprendiz al elegir, porque solo ve la rama que tomó y deja de probar lo que le fue mal (el efecto estufa caliente, Denrell y March, 2001). Sumado al sesgo de resultado (Baron y Hershey, 1988) y a que los casi-fallos se archivan como éxitos (Dillon y Tinsley, 2008), deja dos errores persistentes según la forma del riesgo: con riesgos corrientes persiste el pesimismo (la estufa fría que no vuelves a probar); con riesgos de cola negativa persiste el optimismo (cada vez que sale bien lo refuerza, lo raro se infrapondera al aprender de lo vivido, y el dato que lo corregiría es la vez que sale mal, que puede sacarte del juego). Consecuencia práctica: el único registro de una decisión que el desenlace no contamina es el hecho antes (Fischhoff, 1975), y la supervivencia a un riesgo de cola solo informa si se cuenta como sorpresa, no como acierto."
+  },
+  "pregunta": "Piensa en algo que dejaste de hacer después de que te saliera mal una vez: un tipo de cliente o de proyecto, una forma de trabajar, un sitio, una comida. ¿Qué te hace pensar que la estufa estaba caliente y no que fue un mal día? Y al revés: ¿hay algún riesgo que repites porque siempre ha salido bien, y cuya única prueba de que es peligroso sería precisamente la vez que no saliera? ¿Qué te diría de cada uno un Rafael grabado antes de saber el resultado?",
+  "resumen": "Juzgamos las decisiones por cómo salieron aunque sepamos que no debemos, y en una vida hay un filtro más que en el cosmos: el que fabricas tú al elegir. Eso deja dos errores que no se corrigen: el pesimismo ante lo que salió mal una vez y el optimismo ante los riesgos que casi siempre salen bien.",
+  "rumbo": "Dos opciones: (1) la pendiente desde ayer en «Identidad y copias»: el precio de «vale cualquiera», es decir, el argumento del juicio final (Carter, Leslie, Gott) cuando la clase de referencia es cualquier mente con tus preguntas, y si la respuesta de Brewer, Lewis y Goodman (2026) lo desarma; o (2) «Límites de lo predecible», parado como hilo principal desde el 23, con el cabo de hoy: si el resultado de una decisión es tan ruidoso, ¿cuántas decisiones hacen falta para saber si alguien decide bien, y en qué partes de una vida pesa más la suerte que la habilidad?",
+  "titulo": "El gato de Twain: lo que el narrador aprende de los riesgos que salieron bien"
+}
