@@ -1,6 +1,12 @@
 {
   "entradas": [
     {
+      "id": "2026-12-02",
+      "numero": 35,
+      "titulo": "La urna y la pregunta: lo que el juicio final predice de «vale cualquiera»",
+      "respuesta": false
+    },
+    {
       "id": "2026-12-01",
       "numero": 34,
       "titulo": "El gato de Twain: lo que el narrador aprende de los riesgos que salieron bien",
