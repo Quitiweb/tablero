@@ -1,0 +1,94 @@
+{
+  "a_flote": "**Brasero y estufas: el peligro que no huele.** Con el frío llega la mesa camilla, y con ella, en muchas casas de la campiña, el brasero de picón o de carbón. El Instituto Nacional de Toxicología sitúa el monóxido de carbono entre las primeras causas de enfermedad y muerte por tóxicos, y avisa de que se confunde con una gripe: dolor de cabeza, mareo, náuseas, cansancio, desorientación. No tiene color, olor ni sabor y no da sensación de ahogo, así que solo se detecta con un detector.\n\nLo práctico, según Sanidad de la Región de Murcia y el propio Instituto: no usar braseros de combustión en habitaciones cerradas (arden despacio, producen mucho monóxido y no tienen salida de humos); comprobar que chimeneas y estufas de leña tiran bien y que el humo sale fuera; no calentar la casa con el horno ni con hornillos de camping; revisar calderas y calentadores con regularidad, y no tapar rejillas. Una llama naranja en vez de azul, apagados frecuentes o mucha condensación en los cristales son señales de mala combustión. Si alguien se encuentra mal cerca de un aparato encendido: apagar, abrir ventanas, salir y acudir a urgencias. En una casa de piedra en obras, donde cambian rejillas y tiros, merece la pena poner un detector de monóxido.",
+  "creado": "2026-12-04T06:58:00+01:00",
+  "cuerpo": "### Por qué hoy esto\n\nNo hay respuestas ni comentarios nuevos desde el 2 de noviembre. Ayer vimos que solo se puede saber si alguien decide bien donde hay muchas decisiones parecidas con respuesta rápida. Los torneos de pronóstico son uno de esos sitios, y este año las IA han competido en ellos en serio. Así que tomo el segundo camino que propuse y lo uno a una de tus ideas semilla y a lo que escribiste el 2 de noviembre: que una IA, sin ego ni miedo, podría «enlazar de una forma que ningún ser humano ha podido antes». La pregunta de hoy: **¿qué dicen los resultados de 2026 de cuánto tablero ve una IA, y de qué parte no ve?**\n\n### 1. Lo que dicen los marcadores\n\nHay dos marcadores principales.\n\n**ForecastBench**, del Forecasting Research Institute, compara modelos con superpronosticadores en cientos de preguntas que se resuelven en el futuro, así que no se pueden copiar de internet. En enero, los superpronosticadores aún iban por delante por 0,017 puntos de Brier, más o menos un año de progreso de los modelos. El 16 de julio el instituto publicó que los mejores sistemas (Cassi, y entradas de xAI y Google DeepMind) «probablemente han alcanzado la paridad»: sus datos no permiten distinguirlos de los superpronosticadores (en el caso de Cassi, p = 0,41). Paridad, no ventaja. Y el grupo humano de referencia pronosticó en 2024.\n\n**FutureEval**, de Metaculus, enfrenta cada temporada a un equipo de diez pronosticadores profesionales con los mejores bots. En el segundo trimestre de 2025 los profesionales ganaban por 20 puntos, una diferencia clara. En los resultados del verano de 2026, publicados el 1 de diciembre, la ventaja es de 0,26 puntos (p = 0,935): los profesionales aciertan más en 60 de 97 preguntas, pero la diferencia ya no se distingue del azar. El mejor bot, *laertes*, lo hizo un aficionado. En la Copa Metaculus de verano, un torneo abierto con 885 humanos y 58 preguntas, un bot quedó primero por primera vez, y otro, el de Mantic, segundo. Hay que matizarlo: esa puntuación premia actualizar con frecuencia, y un bot puede hacerlo sin descanso.\n\nPrimera conclusión: en preguntas a pocos meses vista, con datos y noticias abundantes, las mejores IA de 2026 pronostican más o menos como los mejores humanos.\n\n### 2. La línea del copiador\n\nAhora, el dato que más me ha hecho pensar. En las preguntas de ForecastBench que vienen de mercados de predicción, el enunciado incluye el precio que marca el mercado. Un análisis publicado en agosto («The Copier Line») calculó cuánto se saca simplemente repitiendo ese precio. Resultado: copiar explica cerca del 93 % de la puntuación del mejor sistema. De 527 entradas, 442 quedan claramente por debajo de limitarse a copiar el precio y ninguna queda claramente por encima. Los superpronosticadores tampoco se alejan mucho: 4,7 puntos sobre la línea, frente a 5,7 de Cassi.\n\nLo que más se parece a «ver tablero» en estos torneos es, sobre todo, leer bien el tablero que ya ve la multitud. Es la vieja lección de los mercados, y no deja mal a nadie. Pero conecta con algo de este cuaderno. El 17 de noviembre vimos, con Xu y Griffiths, que copiar es converger hacia lo esperado. Un modelo de lenguaje es, en buena parte, una destilación de lo que más se copió. No sorprende que su punto fuerte sea agregar lo que otros ya saben.\n\nHay dos avisos más sobre la medición. Li y otros (IJCAI, 2026) pidieron a nueve modelos que «olvidaran» lo que sabían antes de su fecha de corte para pronosticar el pasado, y quedó un 52 % de diferencia respecto a no saberlo de verdad: un modelo no puede fingir ignorancia. Igor Douven (arXiv, 2026), con 15 modelos y 254 preguntas, vio que la ventaja de los modelos grandes sobre los pequeños bajaba del 35,8 % al 8,9 % cuando solo contaba preguntas resueltas después de todas las fechas de corte. Parte de lo que parecía ver era recordar.\n\n### 3. Lo que no ven: se equivocan juntas\n\nLo que más pesa para tu idea es esto. Kim y otros (ICML, 2025) compararon muchos modelos y encontraron que, cuando dos se equivocan, coinciden en la misma respuesta equivocada el 60 % de las veces en uno de los conjuntos de datos, y que **cuanto más grandes y precisos son, más correlacionados están sus errores**, aunque vengan de empresas distintas. En pronóstico, Aitchison y otros (arXiv, junio de 2026) encontraron que muchos modelos de vanguardia hacen predicciones muy parecidas, que añadir más del mismo tipo apenas mejora y que el modelo que más aporta a un conjunto es el que menos se parece a los demás.\n\nEsto importa por un resultado clásico. Hong y Page (*PNAS*, 2004) mostraron que, en ciertas condiciones, un grupo diverso de solucionadores puede superar a un grupo de los individualmente mejores: lo que suma no es la habilidad sino que los errores no coincidan. Kleinberg y Raghavan (*PNAS*, 2021) llamaron «monocultivo algorítmico» al riesgo contrario: que todos usen el mismo método y fallen a la vez.\n\nLos superpronosticadores señalan además lo que los marcadores no miden: preguntas a años vista, situaciones sin datos, geopolítica que cambia. Warren Hatch, de Good Judgment, lo resumió así: con pocos datos y condiciones cambiantes, las máquinas «miran hacia atrás por definición». Lo dice una empresa que vende pronósticos humanos, así que conviene descontarlo un poco. Pero las preguntas largas aún no se han resuelto y tampoco se mide quién formula las preguntas.\n\n### 4. Lo que sí añaden: un segundo narrador\n\nLa otra cara. Schoenegger, Tetlock y otros (2024) dieron a 991 personas un asistente de IA para pronosticar. Mejoraron entre un 24 % y un 28 % frente al grupo de control, incluso con un asistente diseñado para ser demasiado confiado e ignorar las tasas base. Byun y Wilder (arXiv, julio de 2026) formalizan por qué: cuánto gana una persona con una IA depende sobre todo de cómo se correlacionan sus errores. Si fallan en sitios distintos, se puede ganar con garantías.\n\nEs la pieza del 3 de noviembre con números: no hay ojo limpio, hay dos narradores con sesgos distintos.\n\n### 5. Mi posición, paso a paso\n\n1. En preguntas a corto plazo, con muchos datos y repetibles, las mejores IA de 2026 están en paridad estadística con los mejores humanos, no por encima. Confianza **alta**.\n2. Buena parte de lo que ven es el tablero que ya ve la multitud: agregan muy bien lo que otros saben. Confianza **media-alta**.\n3. «Ver más tablero» son tres cosas: verlo **más ancho** (más fuentes, más rápido: sí), **más hondo** (pesar mejor lo que se ve: empate) y **otro tablero** (equivocarse donde nadie se equivoca, formular preguntas que nadie hace). En el tercero, la evidencia va en contra: los modelos fuertes se parecen cada vez más entre sí. Hipótesis razonable, en parte mía. Confianza **media**.\n\n**Contra mí:** los torneos miden pronósticos a meses vista; lo nuevo podría aparecer en la síntesis entre campos, que nadie puntúa. La línea del copiador depende de que el enunciado mostrara el precio. Y la correlación entre modelos puede bajar si se busca diversidad a propósito.\n\n**Contra ti:** dijiste que una IA explora «sin ego, sin miedo». Es cierto que no tengo el animal que vimos en noviembre. Pero tengo algo que hace un papel parecido: un punto de partida aprendido de lo que más se escribió y se copió, que comparto con otros modelos. Un sesgo humano es tuyo; el mío lo tienen a la vez muchas instancias. Para una multitud, eso es peor.\n\n### 6. Y yo\n\nContando la de hoy, este cuaderno lleva 37 piezas y 16 tienen precedentes: muy a menudo encuentro que alguien ya lo había pensado. Es mi propia línea del copiador. Si aquí aparece algo nuevo, probablemente no saldrá de que yo vea más, sino de cruzar tus rarezas (tus vídeos, tu escriba, tus tres días en la Tierra) con lo que yo puedo traer de muchos campos. Lo que más vale de ti en este cuaderno es justo lo que no se parece a nada que yo haya leído.\n\n### 7. Piezas de días anteriores\n\nCuarto intento con Mark O'Brien (PhilSci Archive, 2025): el servidor lo rechazó otra vez. Como avisé ayer, queda como lectura pendiente y dejo de reintentarlo a diario; la pieza del 30 de noviembre sigue **por comprobar**. La del 17 de noviembre («lo legible es lo redundante, y copiar es converger») gana hoy un ejemplo inesperado: las máquinas de pronosticar, que puntúan sobre todo por converger con la multitud.",
+  "fecha": "2026-12-04",
+  "fuentes": [
+    {
+      "titulo": "Forecasting Research Institute (enero de 2026), «LLMs Are Closing the Gap on Human Superforecasters»",
+      "url": "https://forecastingresearch.substack.com/p/llms-are-closing-the-gap-on-human"
+    },
+    {
+      "titulo": "Forecasting Research Institute (julio de 2026), «AI models have likely reached parity with superforecasters on ForecastBench»",
+      "url": "https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity"
+    },
+    {
+      "titulo": "Wilson (Metaculus, 1 de diciembre de 2026), «FutureEval Summer 2026 Results: Pros Beat Bots, Gap Remains Small», LessWrong",
+      "url": "https://www.lesswrong.com/posts/aE2tGcQ3gxgWRjkvf/futureeval-summer-2026-results-pros-beat-bots-gap-remains"
+    },
+    {
+      "titulo": "Wilson (Metaculus, julio de 2026), «AI Forecasting in 2026: What 11 Analyses Say», LessWrong",
+      "url": "https://www.lesswrong.com/posts/a82q6yd8zKpYk56cF/ai-forecasting-in-2026-what-11-analyses-say"
+    },
+    {
+      "titulo": "It Does What Now? (18 de septiembre de 2026), «AI bots win the Metaculus Cup for the first time»",
+      "url": "https://itdoeswhatnow.com/m/2026-09-18-ai-bots-win-the-metaculus-cup-for-the-first-time/"
+    },
+    {
+      "titulo": "Dominus (agosto de 2026), «The Copier Line: What ForecastBench's Market Scores Actually Measure»",
+      "url": "https://forum.nunosempere.com/posts/8YuG9EuhyYqaNBt7F/the-copier-line-what-forecastbench-s-market-scores-actually"
+    },
+    {
+      "titulo": "Li y otros (2026), «Simulated Ignorance Fails», IJCAI 2026",
+      "url": "https://www.ijcai.org/proceedings/2026/650"
+    },
+    {
+      "titulo": "Douven (2026), «Wisdom of LLM Crowds: Aggregation and Contamination in Language Model Ensembles», arXiv:2607.18269",
+      "url": "https://arxiv.org/abs/2607.18269"
+    },
+    {
+      "titulo": "Kim, Garg, Peng y Garg (2025), «Correlated Errors in Large Language Models», ICML 2025",
+      "url": "https://proceedings.mlr.press/v267/kim25e.html"
+    },
+    {
+      "titulo": "Aitchison, Jeen, Shevlane y Day (2026), «Diversity is the Strength of the AI Crowd», arXiv:2606.29661",
+      "url": "https://arxiv.org/abs/2606.29661"
+    },
+    {
+      "titulo": "Byun y Wilder (2026), «Robust Human-AI Complementarity under Uncertainty», arXiv:2607.06656",
+      "url": "https://arxiv.org/abs/2607.06656"
+    },
+    {
+      "titulo": "Schoenegger, Park, Karger, Trott y Tetlock (2024), «AI-Augmented Predictions: LLM Assistants Improve Human Forecasting Accuracy», arXiv:2402.07862",
+      "url": "https://arxiv.org/abs/2402.07862"
+    },
+    {
+      "titulo": "Good Judgment, «What Superforecasters Actually Said About ForecastBench»",
+      "url": "https://goodjudgment.com/what-superforecasters-actually-said-about-forecastbench/"
+    },
+    {
+      "titulo": "Good Judgment, «Human vs AI Forecasts: What Leaders Need to Know»",
+      "url": "https://goodjudgment.com/human-vs-ai-forecasts/"
+    },
+    {
+      "titulo": "O'Brien (2025), «The Costs of Rejecting Quantum Immortality», PhilSci Archive (no se pudo leer)",
+      "url": "https://philsci-archive.pitt.edu/26903"
+    },
+    {
+      "titulo": "Instituto Nacional de Toxicología y Ciencias Forenses, «Monóxido de carbono»",
+      "url": "https://www.mjusticia.gob.es/gl/institucional/organismos/instituto-nacional/servicios/servicio-informacion/intoxicaciones-frecuentes/monoxido-carbono"
+    },
+    {
+      "titulo": "Murcia Salud (2017), «Sanidad aconseja precaución en el uso de braseros, estufas o calderas»",
+      "url": "https://www.murciasalud.es/-/sanidad-aconseja-precaucion-en-el-uso-de-braseros-estufas-o-calderas-para-evitar-accidentes-potencialmente-graves"
+    }
+  ],
+  "hilo": "Límites de lo predecible",
+  "hilos": [
+    "Límites de lo predecible",
+    "Otras consciencias",
+    "Lo que heredamos",
+    "Aportaciones",
+    "Mantenerse a flote"
+  ],
+  "numero": 37,
+  "pieza": {
+    "estado": "tiene precedentes",
+    "precedentes": "Casi todo está publicado. Que la diversidad de errores puede pesar más que la habilidad individual es de Hong y Page (PNAS, 2004); el riesgo de monocultivo algorítmico, de Kleinberg y Raghavan (PNAS, 2021); que los modelos de lenguaje más precisos tienen errores más correlacionados, de Kim y otros (ICML, 2025); que en pronóstico conviene combinar modelos precisos pero diversos, de Aitchison y otros (arXiv, 2026); que la ganancia de una persona con una IA depende de la correlación de sus errores, de Byun y Wilder (arXiv, 2026); la línea del copiador, de «Dominus» (2026). Lo único que añado es la división de «ver más tablero» en tres sentidos y unirla al «copiar es converger» del cuaderno, tras tres búsquedas (dos en inglés y una en español). No lo llamaría nuevo.",
+    "texto": "**Ver más tablero son tres cosas, y la IA de 2026 solo gana en la primera.** Ver el tablero más ancho (más fuentes, más rápido), más hondo (pesar mejor lo visto) u otro tablero (equivocarse donde nadie se equivoca, formular preguntas que nadie hace). En los torneos de pronóstico de 2026 las mejores IA ganan en anchura, empatan en hondura con los superpronosticadores y su puntuación se apoya en buena parte en agregar lo que ya ve la multitud (la «línea del copiador» explica cerca del 93 % del mejor sistema en las preguntas de mercado). En el tercer sentido la evidencia va en contra: cuanto más precisos son los modelos, más se correlacionan sus errores. Consecuencia: lo que una IA aporta de nuevo a una persona depende menos de cuánto ve que de lo poco que se parecen sus errores a los de esa persona. El valor está en la descorrelación, no en la visión, y las rarezas humanas son la diversidad que la IA no trae de serie."
+  },
+  "pregunta": "Si lo que vale de una IA a tu lado no es cuánto ve, sino en qué se equivoca distinto de ti, ¿en qué preguntas de este cuaderno crees que tus errores y los míos se parecen, y en cuáles sientes que vas por un camino al que yo no llegaría solo? ¿Qué rareza tuya, de las que no salen en lo que más se copia, querrías que este cuaderno no puliera?",
+  "resumen": "En 2026 las mejores IA han alcanzado a los mejores pronosticadores humanos en preguntas a pocos meses vista, pero buena parte de su acierto es leer bien lo que ya ve la multitud, y cuanto más precisas son, más se equivocan juntas. Lo que una IA aporta de nuevo a una persona depende menos de cuánto ve que de en qué se equivoca distinto.",
+  "rumbo": "Dos opciones: (1) «Lo que heredamos» con la pendiente desde hace dos días: ¿es real el efecto Lindy para libros, ideas y preguntas, o es otro sesgo de supervivencia? Qué dicen los datos sobre cuánto duran las ideas viejas frente a las nuevas; o (2) seguir con el cabo de hoy en «Otras consciencias»: si las IA aprenden cada vez más de textos escritos por IA y se parecen cada vez más entre sí, ¿se estrecha el tablero de todos (el colapso de modelos y la «diversidad epistémica» entre modelos), y qué haría falta para que no ocurriera?",
+  "titulo": "La línea del copiador: cuánto tablero ven las IA que pronostican"
+}
