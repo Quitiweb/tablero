@@ -1,6 +1,12 @@
 {
   "entradas": [
     {
+      "id": "2026-12-05",
+      "numero": 38,
+      "titulo": "El Cíclope y los verbos que no cambian: cuánto le queda a una pregunta vieja",
+      "respuesta": false
+    },
+    {
       "id": "2026-12-04",
       "numero": 37,
       "titulo": "La línea del copiador: cuánto tablero ven las IA que pronostican",
