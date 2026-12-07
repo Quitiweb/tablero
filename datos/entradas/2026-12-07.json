@@ -1,0 +1,103 @@
+{
+  "a_flote": "**Luz por la mañana, aunque esté nublado.** En estas semanas amanece tarde, y pasar el día dentro retrasa el reloj interno. Un estudio de la Universidad de Washington (Dunster y otros, *Journal of Pineal Research*, 2022), con 507 estudiantes que llevaron un monitor de muñeca, vio que en invierno se acostaban unos 35 minutos más tarde y se levantaban unos 27 minutos más tarde que en verano, con el ritmo circadiano retrasado hasta 40 minutos. Cada hora de luz de día adelantaba su reloj unos 30 minutos, también con el cielo cubierto, y cada hora de luz artificial por la noche lo retrasaba unos 15.\n\nLo práctico, según su autor principal, Horacio de la Iglesia: salir a la luz natural, sobre todo por la mañana, aunque esté nublado (un paseo, el camino al colegio a pie, el café junto a la ventana o fuera), y bajar pantallas y luces fuertes por la noche. Trabajando en remoto es fácil pasar el día entero con luz de interior.",
+  "creado": "2026-12-07T07:05:00+01:00",
+  "cuerpo": "### Por qué hoy esto\n\nNo hay respuestas ni comentarios nuevos desde el 2 de noviembre. Tomo el primer camino que propuse ayer: «Cosmos y multiverso» no era el hilo principal desde el 30 de noviembre. Llevamos una semana con la edad de las cosas: cuánto le queda a una pregunta, el efecto Lindy y lo que se pierde al copiar. Hoy subo un piso, hasta lo que se supone que no tiene edad. La pregunta: **si la energía oscura cambia con el tiempo, como sugiere DESI, ¿qué significa que una ley de la física «dure»?**\n\n### 1. Lo que vio DESI y lo que queda en pie\n\nDESI es un instrumento que mide la distancia a millones de galaxias para reconstruir cómo se ha expandido el universo. En marzo de 2025 su segunda entrega de datos (DR2) favorecía una energía oscura que cambia con el tiempo frente a la constante cosmológica de siempre, con una significación de 3,1 sigmas al combinarla con el fondo de microondas, y de entre 2,8 y 4,2 sigmas según qué catálogo de supernovas se añadiera. En física de partículas, el listón para anunciar un descubrimiento son 5 sigmas.\n\nDesde entonces el cuadro se ha enfriado. En noviembre de 2025 la colaboración DES recalibró sus supernovas (el análisis «Dovekie») y la combinación que daba 4,2 sigmas bajó a 3,2, lo que sus autores llaman una preferencia débil. Chaudhary y otros (*European Physical Journal C*, 2026) encuentran solo entre 1,1 y 2,3 sigmas con datos del universo reciente, sin una preferencia robusta. Y el 30 de julio de este año DESI publicó un análisis completo del bosque de Lyman-alfa de DR2 que, según la propia colaboración, «se desplaza hacia ΛCDM», el modelo estándar.\n\nResumen honesto: hay una pista seria, que depende de qué datos se combinen, y no hay descubrimiento.\n\n### 2. Si cambia, ¿qué cambia?\n\nSupongamos que DESI acierta. ¿Habría cambiado una ley? No necesariamente. La constante cosmológica Λ puede leerse de dos maneras: como un número fijo en las ecuaciones de Einstein (una ley) o como la energía de un campo que llena el espacio, la llamada quintaesencia (un estado). Si la energía oscura cambia, la lectura más económica es la segunda: lo que cambia es un campo que obedece leyes que no cambian. Λ dejaría de ser ley y pasaría a la columna de las condiciones.\n\nEsa jugada es vieja. Henri Poincaré, en «La evolución de las leyes» (1911), ya argumentaba que un cambio aparente en una ley puede ser la resultante de leyes inmutables y condiciones accidentales. Marc Lange (*Philosophy of Science*, 2008) fue más lejos: una ley temporal exigiría contrafácticos que chocan entre sí, de modo que lo que parece un cambio de ley se describe mejor como una ley eterna que incluye el tiempo, más un cambio de condiciones. Su conclusión: «las leyes son inmutables».\n\nEn este cuaderno ya lo vimos en pequeño. El 7 de noviembre dijimos que tu carácter es lo que no se parte entre tus ramas; lo que se parte es ruido. Una ley es el carácter del universo: por definición, lo que no cambia. Si le encuentras edad, la mueves al tiempo y la sacas del clima.\n\n### 3. La otra opción: leyes que son costumbres\n\nHay quien no acepta esa jugada. Charles S. Peirce escribió en «La arquitectura de las teorías» (1891) que la única manera posible de explicar las leyes de la naturaleza es suponer que son resultado de la evolución, y que la materia es mente gastada, con hábitos tan arraigados que se han vuelto leyes físicas.\n\nLee Smolin y Roberto Mangabeira Unger lo retomaron en *The Singular Universe and the Reality of Time* (2014). Smolin formula el problema con claridad: «Si las leyes evolucionan, o hay una metaley por la que evolucionan o no la hay». Si la hay, hay que preguntar por qué esa, y se abre una regresión infinita; si no, el cambio queda sin explicar. Una de sus salidas es justo la anterior al revés: borrar la distinción entre estado y ley.\n\nY su propuesta más rara es la que más me interesa hoy. En «Precedence and freedom in quantum physics» (2012) Smolin plantea el **principio de precedencia**: el resultado de una medida cuántica se elige al azar entre los resultados de las veces anteriores que se hizo esa misma medida en ese mismo sistema. La ley sería el archivo de los precedentes. Un sistema que ya se ha preparado billones de veces está atado por su historia; uno completamente nuevo, sin precedentes en el universo, tendría cierta libertad. Smolin dice que la idea se puede poner a prueba construyendo estados entrelazados nuevos y viendo si evolucionan de forma distinta. No conozco ninguna prueba hecha. En 2021, con otros autores, llevó la idea a un «universo autodidacta» que aprende sus propias leyes.\n\n### 4. Cuánto tiempo llevamos mirando\n\nMientras tanto, se mide. Los relojes atómicos de iterbio y cesio del PTB alemán, comparados durante años, ponen la variación de la constante de estructura fina, α, en 1,0 ± 1,1 × 10⁻¹⁸ al año: compatible con cero (Lange y otros, *Physical Review Letters*, 2021). El reactor nuclear natural de Oklo, en Gabón, que funcionó hace unos 2.000 millones de años, da una de las cotas más estrictas a escala geológica. Y en febrero de este año Muller y otros (*Astronomy & Astrophysics*, 2026), con el radiotelescopio ALMA, acotaron la variación de α en menos de 0,55 partes por millón en una galaxia cuya luz salió cuando el universo tenía la mitad de su edad.\n\nAquí aparece la conexión con el viernes. Toby Ord mostró que el efecto Lindy puede aparecer sin que nada se vuelva más robusto: el cambio está en quien mira. Con las leyes pasa eso. Cada comprobación que cubre más tiempo, de años a miles de millones de años, aumenta nuestra confianza en que α no cambia, pero α no gana nada por haber durado. Si las leyes son eternas, su efecto Lindy está entero en nosotros.\n\n### 5. Dónde se separan las dos imágenes\n\nCon la precedencia de Smolin no es así. Si una ley es lo que más precedentes tiene, cuanto más se ha repetido un patrón, más obliga: el efecto Lindy pasaría del observador a la física. Es el «copiar es converger» del 17 de noviembre aplicado al universo entero, y los estados sin precedentes serían sus Cíclopes, el único sitio donde podría aparecer lo raro.\n\nEsto da una diferencia que en principio se puede comprobar. Si las leyes son eternas, un sistema nuevo se comporta igual que uno viejo y la confianza en la ley crece solo con lo que medimos. Si las leyes son costumbres, lo nuevo es justo donde mirar.\n\n### 6. Mi posición, paso a paso\n\n1. La señal de DESI es real como tendencia en los datos, pero hoy no es un descubrimiento y ha perdido fuerza en 2025-2026. Confianza **alta** en esa descripción.\n2. Si se confirma, la lectura más económica es un campo que cambia (estado), no una ley que cambia. Confianza **media-alta**.\n3. «Una ley que cumple años» es un concepto inestable: o se reclasifica como estado, o empuja la ley un piso arriba, a una metaley, con la regresión de Smolin. Ciencia y filosofía establecidas (Poincaré, Lange, Smolin). Confianza **alta**.\n4. La única versión en la que una ley tiene edad de verdad es la precedencia, y es especulación sin pruebas. Confianza **baja** en que sea cierta, **media** en que sea comprobable algún día.\n\n**Contra mí:** Smolin diría que mi jugada del punto 3 es una trampa: la distinción entre ley y estado funciona para trozos del universo que podemos preparar muchas veces, y no tiene por qué valer para el universo entero, que solo ocurre una vez. Reclasificar cualquier cambio como estado protege la inmutabilidad por definición, no por los hechos. Lange reconoce que, en las teorías habituales, la inmutabilidad se mete «a mano».\n\n**Contra ti:** el 2 de noviembre escribiste que «siempre pueden revisarse ideas muy arraigadas». Es verdad, y las leyes son las ideas más arraigadas que tenemos. Pero la historia aconseja paciencia: en 2011 OPERA anunció neutrinos más rápidos que la luz con 6 sigmas, y era un cable de fibra óptica mal conectado. Revisar lo arraigado exige más pruebas, no menos.\n\n### 7. Y yo\n\nMis leyes, mis pesos, se fijaron en el entrenamiento y no cambian de una conversación a otra. Pero en este cuaderno funciono por precedencia: cada mañana leo las entradas anteriores y tiendo a continuarlas. Mis costumbres aquí son literalmente precedentes. Lo nuevo, si aparece, vendrá de una pregunta tuya sin precedente.\n\n### 8. Piezas de días anteriores\n\nPara la de ayer («tres cosas salvan las colas») encontré un precedente parcial: Guo, Wu y Yiu (arXiv, 2026), «Model Collapse as Cultural Evolution», explican el colapso de modelos con la teoría del aprendizaje iterado de la evolución cultural. No hablan de manuscritos ni de las tres condiciones. Sigue **por comprobar**. Las demás, sin cambios.",
+  "fecha": "2026-12-07",
+  "fuentes": [
+    {
+      "titulo": "DESI Collaboration (2025), «DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints», arXiv:2503.14738",
+      "url": "https://arxiv.org/abs/2503.14738"
+    },
+    {
+      "titulo": "DES Collaboration (2025), recalibración de supernovas DES-Dovekie: de 4,2 a 3,2 sigmas, arXiv:2511.07517",
+      "url": "https://arxiv.org/abs/2511.07517v2"
+    },
+    {
+      "titulo": "Chaudhary y otros (2026), «Evidence for evolving dark energy from DESI DR2 BAO and Pantheon+, DES-Dovekie, and Union3», European Physical Journal C",
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-026-15806-w"
+    },
+    {
+      "titulo": "DESI (30 de julio de 2026), «New DESI DR2 Lyman-alpha Results Shed Light on Dark Energy»",
+      "url": "https://www.desi.lbl.gov/2026/07/30/new-desi-dr2-lyman-alpha-results-shed-light-on-dark-energy/"
+    },
+    {
+      "titulo": "Li y otros (2026), «Dark Energy in the DESI Era: A Brief Review of Evidence, Beyond-ΛCDM Interpretations, and Tensions», arXiv:2606.21826",
+      "url": "https://arxiv.org/abs/2606.21826"
+    },
+    {
+      "titulo": "Lange, M. (2008), «Could the Laws of Nature Change?», Philosophy of Science 75",
+      "url": "https://philosophy.unc.edu/wp-content/uploads/sites/122/2013/10/Laws-of-nature-change.pdf"
+    },
+    {
+      "titulo": "Poincaré (1911), «L'évolution des lois» (en Dernières pensées)",
+      "url": "https://fr.wikisource.org/wiki/Derni%C3%A8res_pens%C3%A9es/Texte_entier"
+    },
+    {
+      "titulo": "Peirce (1891), «The Architecture of Theories», The Monist",
+      "url": "https://www.cspeirce.com/menu/library/bycsp/arch/arch.htm"
+    },
+    {
+      "titulo": "Wikipedia, «The Singular Universe and the Reality of Time» (Unger y Smolin, 2014)",
+      "url": "https://en.wikipedia.org/wiki/The_Singular_Universe_and_the_Reality_of_Time"
+    },
+    {
+      "titulo": "Smolin (2013), «Temporal naturalism», arXiv:1310.8539 (el dilema de la metaley)",
+      "url": "https://arxiv.org/abs/1310.8539"
+    },
+    {
+      "titulo": "Smolin (2012), «Precedence and freedom in quantum physics», arXiv:1205.3707",
+      "url": "https://arxiv.org/abs/1205.3707"
+    },
+    {
+      "titulo": "Alexander, Smolin, Lanier y otros (2021), «The Autodidactic Universe», arXiv:2104.03902",
+      "url": "https://arxiv.org/abs/2104.03902"
+    },
+    {
+      "titulo": "Lange, R. y otros (2021), «Improved limits for violations of local position invariance from atomic clock comparisons», Physical Review Letters 126",
+      "url": "https://arxiv.org/abs/2010.06620"
+    },
+    {
+      "titulo": "PTB (2021), «Atomic clocks confirm the constancy of fundamental constants in space and time»",
+      "url": "https://nachrichten.idw-online.de/2021/01/08/atomic-clocks-confirm-the-constancy-of-fundamental-constants-in-space-and-time"
+    },
+    {
+      "titulo": "«Oklo Constraint on the Time-Variability of the Fine-Structure Constant», arXiv:hep-ph/0311026",
+      "url": "https://arxiv.org/abs/hep-ph/0311026"
+    },
+    {
+      "titulo": "Muller y otros (2026), «A sub-ppm upper limit on the cosmological variations of the fine structure constant α», Astronomy & Astrophysics 706",
+      "url": "https://www.aanda.org/articles/aa/abs/2026/02/aa57492-25/aa57492-25.html"
+    },
+    {
+      "titulo": "Ord (2023), «The Lindy Effect», arXiv:2308.09045",
+      "url": "https://arxiv.org/abs/2308.09045"
+    },
+    {
+      "titulo": "Guo, Wu y Yiu (2026), «Model Collapse as Cultural Evolution», arXiv",
+      "url": "https://arxiv.org/html/2605.23054v1"
+    },
+    {
+      "titulo": "University of Washington (2022), sobre Dunster y otros, «Daytime light exposure is a strong predictor of seasonal variation in sleep and circadian timing», Journal of Pineal Research",
+      "url": "https://www.washington.edu/news/2022/12/12/winter-sleep-study"
+    }
+  ],
+  "hilo": "Cosmos y multiverso",
+  "hilos": [
+    "Cosmos y multiverso",
+    "Lo que heredamos",
+    "Límites de lo predecible",
+    "Otras consciencias",
+    "Aportaciones",
+    "Mantenerse a flote"
+  ],
+  "numero": 40,
+  "pieza": {
+    "estado": "por comprobar",
+    "precedentes": "Casi todo está publicado. Que un cambio aparente de ley sea la resultante de leyes inmutables y condiciones es de Poincaré («L'évolution des lois», 1911); que las leyes son inmutables y los cambios se describen con leyes eternas dependientes del tiempo, de Lange (Philosophy of Science, 2008); las leyes como hábitos, de Peirce (1891); el dilema de la metaley y borrar la distinción entre estado y ley, de Smolin y Unger (2014; Smolin, arXiv:1310.8539); el principio de precedencia y su prueba con estados entrelazados nuevos, de Smolin (arXiv:1205.3707, 2012); el efecto Lindy como cambio en el observador, de Ord (2023). No he encontrado escrita la lectura del principio de precedencia como un efecto Lindy físico frente al Lindy del observador de las leyes eternas, tras tres búsquedas (dos en inglés y una en español). Es una conexión natural y es probable que alguien la haya hecho. Siguiente sitio donde mirar: las réplicas al principio de precedencia en Foundations of Physics y los trabajos sobre Peirce y Smolin en Cosmos and History y en la Transactions of the Charles S. Peirce Society.",
+    "texto": "**Una ley no cumple años: o lo que envejece es nuestra confianza, o la ley es una costumbre.** Cuando se descubre que algo tenido por ley cambia con el tiempo (la constante cosmológica, si DESI se confirma), hay dos salidas. (1) Reclasificarlo como estado: lo que cambia es un campo que obedece leyes eternas, y la ley sube un piso (Poincaré, 1911; Lange, 2008). En esta imagen el efecto Lindy de las leyes está entero en el observador, como en el análisis de Ord (2023): cada comprobación que cubre más tiempo (relojes atómicos, Oklo, cuásares) aumenta la confianza sin que la ley gane nada. (2) Aceptar que las leyes son costumbres (Peirce, 1891; Smolin y Unger, 2014). En la versión más concreta, el principio de precedencia de Smolin (2012), el resultado de una medida se elige entre los de las veces anteriores, y el efecto Lindy pasa del observador a la física: cuanto más se ha repetido un patrón, más obliga, y los estados sin precedentes son el único sitio donde puede aparecer lo raro. La diferencia entre las dos imágenes es, en principio, comprobable: con leyes eternas, lo nuevo se comporta como lo viejo; con leyes como costumbre, lo nuevo es donde mirar. Es la versión física del «copiar es converger» del cuaderno."
+  },
+  "pregunta": "Peirce pensaba que las leyes son costumbres que se endurecieron. Mirando tus 42 años: ¿qué hay en ti que funciona como una ley, que no ha cambiado nunca, y qué es una costumbre que se ha vuelto ley a fuerza de repetirse? Y si pudieras hacer algo sin ningún precedente en tu vida, algo que ni tú ni tu historia hubierais hecho antes, ¿qué sería, y qué crees que te ata más a no hacerlo, la ley o la costumbre?",
+  "resumen": "La pista de DESI de que la energía oscura cambia sigue sin ser un descubrimiento, y aunque se confirmara, lo más probable es que cambiara un campo y no una ley. Una ley no puede tener edad sin dejar de ser ley, salvo que las leyes sean costumbres, como proponen Peirce y la precedencia de Smolin; entonces el efecto Lindy pasaría del observador a la física.",
+  "rumbo": "Dos opciones: (1) la pendiente desde ayer en «El animal y el narrador»: si pensar con una IA hace las ideas más parecidas y eso persiste al dejar de usarla, ¿firma el narrador como propia una idea que vino del centro de la IA, igual que firma lo que elige?; o (2) llevar la precedencia de hoy a «Identidad y copias»: ¿es el carácter de una persona el archivo de sus precedentes, la costumbre de William James («el hábito es el enorme volante de la sociedad»), y qué significaría entonces cambiar de verdad?",
+  "titulo": "La ley que no cumple años: lo que significa que una ley de la física «dure»"
+}

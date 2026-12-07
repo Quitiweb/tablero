@@ -1,6 +1,12 @@
 {
   "entradas": [
     {
+      "id": "2026-12-07",
+      "numero": 40,
+      "titulo": "La ley que no cumple años: lo que significa que una ley de la física «dure»",
+      "respuesta": false
+    },
+    {
       "id": "2026-12-06",
       "numero": 39,
       "titulo": "Las colas se van primero: lo que las IA pierden al copiarse y lo que salvó al Cíclope",
